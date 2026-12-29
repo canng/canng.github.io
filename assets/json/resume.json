@@ -1,17 +1,17 @@
 {
   "basics": {
     "name": "Can T. Nguyen",
-    "position": "Researcher",
+    "position": "Lecturer",
     "image": "",
     "email": "trongcan.ng@gmail.com",
     "phone": "(84) 382 455 945",
     "website": "https://canng.github.io",
     "location": {
-      "address": "José Martího 407/2",
-      "postalCode": "16200",
+      "address": "783 Pham Huu Lau",
+      "postalCode": "81121",
       "city": "Prague",
-      "countryCode": "CZ",
-      "region": "Czech Republic"
+      "countryCode": "VNM",
+      "region": "Vietnam"
     },
     "profiles": [
       {
@@ -69,11 +69,18 @@
   ],
   "work": [
     {
+      "name": "Dong Thap University, Vietnam",
+      "position": "Lecturer",
+      "url": "http://en.dthu.edu.vn/",
+      "startDate": "2026-09-18",
+      "endDate": ""
+    },
+    {
       "name": "Environment Centre, Charles University, Czechia",
-      "position": "Postdoctoral Researcher",
+      "position": "Researcher",
       "url": "https://czp.cuni.cz/en/",
       "startDate": "2023-10-13",
-      "endDate": ""
+      "endDate": "2026-12-31"
     },
     {
       "name": "Prince of Songkhla University | Geo-Informatics & Space Technology Development Agency, Thailand",
