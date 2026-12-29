@@ -17,29 +17,29 @@ nav_order: 6
 <div class="row justify-content-sm-center">
     <div class="col-sm-4 mt-3 mt-md-0">
         <p><b>Dr. Can T. Nguyen</b> <br>
-        Environment Centre, Charles University <br>
-        José Martího 407/2 <br>
-        16200 Praha 6-Veleslavín <br>
-        Czech Republic </p>
+        Faculty of Agriculture, Natural resources and Environment, Dong Thap University <br>
+        783 Pham Huu Lau, Cao Lanh subdistrict <br>
+        Dong Thap province 81121 <br>
+        Vietnam </p>
         <span class="fa-solid fa-square-phone"></span> (84) 342 455 945 <br>
         <i class="fa-solid fa-envelope"></i> trongcan.ng@gmail.com
     </div>
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/CZP_CUNI.jpg" title="czp" class="img-fluid rounded z-depth-1" zoomable=true width="80%" %}
-        Krystal campus, <span class="copyright">&copy;</span> CZP, CUNI <br>
+        {% include figure.liquid path="assets/img/DTHU.jpg" title="czp" class="img-fluid rounded z-depth-1" zoomable=true width="80%" %}
+        <span class="copyright">&copy;</span> Dong Thap University <br>
     </div>
 </div>
 
 <br>
 <br>
 
-#### Directions to the Environment Centre
+#### Directions to Dong Thap University
 
 <div id="map" style="width:90%;height:500px"></div>
 
 <script>
 function myMap() {
-  var myCenter = new google.maps.LatLng( 50.094025,14.341628);
+  var myCenter = new google.maps.LatLng(10.420167,105.644532);
   var mapCanvas = document.getElementById("map");
   var mapOptions = {center: myCenter, zoom: 15};
   var map = new google.maps.Map(mapCanvas, mapOptions);
@@ -47,7 +47,7 @@ function myMap() {
   marker.setMap(map);
 
   var infowindow = new google.maps.InfoWindow({
-  content: "Krystal, José Martího 407/2, 16200 Praha 6-Veleslavín"
+  content: "Dong Thap University"
 });
 
 infowindow.open(map,marker);

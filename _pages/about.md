@@ -9,9 +9,11 @@ profile:
   image: cannguyen_czp.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Environment Centre, Charles University</p>
-    <p>José Martího 407/2</p>
-    <p>16200 Prague, Czech Republic</p>
+    <p>Faculty of Agriculture, Natural resources and Environment</p>
+    <p>Dong Thap University</p>
+    <p>783 Pham Huu Lau, Cao Lanh subdistrict</p>
+    <p>Dong Thap, Vietnam
+</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -29,7 +31,9 @@ latest_posts:
 
 <br>
 
-<b>Can T. Nguyen</b> is a junior scientist. He is currently working as a researcher at Environmental Footprint Lab, <a href="https://czp.cuni.cz/en/">Charles University Environment Centre</a> (CZP) under the project of <a href="https://czp.cuni.cz/en/projects/pathways-towards-environmental-sustainability-gacr-expro-2023-2027"><b>Pathways towards Environmental Sustainability</b> (GAČR EXPRO; 2023–2027)</a> with <a href="https://czp.cuni.cz/en/about-us/staff/jan-weinzettel">Dr. Jan Weinzettel</a> and <a href="https://czp.cuni.cz/en/about-us/staff/davina-vackarova">Dr. Davina Vačkářová</a>.<br>
+<b>Can T. Nguyen</b> is a junior scientist and lecturer at <a href="https://en.dthu.edu.vn/">Dong Thap University</a>, Vietnam. He is involved in undergraduate and postgraduate teaching, research, and academic activities in the fields of environmental technology and management.<br>
+<br>
+Previously, he worked as a researcher at the Environmental Footprint Lab, <a href="https://czp.cuni.cz/en/">Charles University Environment Centre</a> (CZP) under the project of <a href="https://czp.cuni.cz/en/projects/pathways-towards-environmental-sustainability-gacr-expro-2023-2027"><b>Pathways towards Environmental Sustainability</b> (GAČR EXPRO; 2023–2027)</a> with <a href="https://czp.cuni.cz/en/about-us/staff/jan-weinzettel">Dr. Jan Weinzettel</a> and <a href="https://czp.cuni.cz/en/about-us/staff/davina-vackarova">Dr. Davina Vačkářová</a>.<br>
 <br>
 Prior to join CZP, he was a postdoc researcher for a joint program between <a href="https://en.psu.ac.th/">Prince of Songkla University (Hatyai campus)</a> and <a href="https://www.gistda.or.th/home.php?lang=EN">Geo-Informatics and Space Technology Development Agency </a>(GISTDA, Public Orgainization), under the framework of <a href="https://www.futureearththailand.org/frontpage">Future Earth Thailand</a>. <br>
 <br>
