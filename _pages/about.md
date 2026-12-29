@@ -12,8 +12,7 @@ profile:
     <p>Faculty of Agriculture, Natural resources and Environment</p>
     <p>Dong Thap University</p>
     <p>783 Pham Huu Lau, Cao Lanh subdistrict</p>
-    <p>Dong Thap, Vietnam
-</p>
+    <p>Dong Thap, Vietnam</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -33,9 +32,7 @@ latest_posts:
 
 <b>Can T. Nguyen</b> is a junior scientist and lecturer at <a href="https://en.dthu.edu.vn/">Dong Thap University</a>, Vietnam. He is involved in undergraduate and postgraduate teaching, research, and academic activities in the fields of environmental technology and management.<br>
 <br>
-Previously, he worked as a researcher at the Environmental Footprint Lab, <a href="https://czp.cuni.cz/en/">Charles University Environment Centre</a> (CZP) under the project of <a href="https://czp.cuni.cz/en/projects/pathways-towards-environmental-sustainability-gacr-expro-2023-2027"><b>Pathways towards Environmental Sustainability</b> (GAČR EXPRO; 2023–2027)</a> with <a href="https://czp.cuni.cz/en/about-us/staff/jan-weinzettel">Dr. Jan Weinzettel</a> and <a href="https://czp.cuni.cz/en/about-us/staff/davina-vackarova">Dr. Davina Vačkářová</a>.<br>
-<br>
-Prior to join CZP, he was a postdoc researcher for a joint program between <a href="https://en.psu.ac.th/">Prince of Songkla University (Hatyai campus)</a> and <a href="https://www.gistda.or.th/home.php?lang=EN">Geo-Informatics and Space Technology Development Agency </a>(GISTDA, Public Orgainization), under the framework of <a href="https://www.futureearththailand.org/frontpage">Future Earth Thailand</a>. <br>
+Previously, he worked as a researcher at the Environmental Footprint Lab, <a href="https://czp.cuni.cz/en/">Charles University Environment Centre</a> (CZP) under the project of <a href="https://czp.cuni.cz/en/projects/pathways-towards-environmental-sustainability-gacr-expro-2023-2027"><b>Pathways towards Environmental Sustainability</b> (GAČR EXPRO; 2023–2027)</a> with <a href="https://czp.cuni.cz/en/about-us/staff/jan-weinzettel">Dr. Jan Weinzettel</a> and <a href="https://czp.cuni.cz/en/about-us/staff/davina-vackarova">Dr. Davina Vačkářová</a>. Prior to join CZP, he was a postdoc researcher for a joint program between <a href="https://en.psu.ac.th/">Prince of Songkla University (Hatyai campus)</a> and <a href="https://www.gistda.or.th/home.php?lang=EN">Geo-Informatics and Space Technology Development Agency </a>(GISTDA, Public Orgainization), under the framework of <a href="https://www.futureearththailand.org/frontpage">Future Earth Thailand</a>. <br>
 <br>
 He completed doctoral degree in Environmental Technology in 2022 at <a href="https://www.jgsee.kmutt.ac.th/v3/">The Joint Graduate School of Energy and Environment </a>(JGSEE), <a href="https://www.kmutt.ac.th/en/">King Mongkut’s University of Technology Thonburi </a>(KMUTT, Thailand), under the supervision of <a href="https://www.jgsee.kmutt.ac.th/v3/personnel/assoc-prof-dr-amnat-chidthaisong/">Prof. Amnat Chidthaisong</a>. His research focuses were <u>Urbanization</u> and <u>Climate Change</u> Impacts on <u>Urban Thermal Environments</u> and <u>Nature-based Solutions (NbS)</u> of <u>Urban Green Spaces (UGS)</u>. He received B.Eng. and M.Sc. in Land Management from <a href="https://en.ctu.edu.vn/">Can Tho University (CTU)</a>, Vietnam, in 2016 and 2019, respectively. In 2016, he joined <a href="https://lrd.ctu.edu.vn/en/">Land Resources Department (LRD)</a>, College of Environment and Natural Resources, CTU as a Research and Teaching Assistant (RA/TA), where he closely worked with <a href="https://lrd.ctu.edu.vn/en/gioi-thieu/staffs/12-staff/64-assoc-prof-nguyen-thi-hong-diep.html">Assoc. Prof. Nguyen Thi Hong Diep</a>. In 2018, he was a short-term visiting researcher at <a href="http://kgeo.org/kgeo/">KMUTT Geospatial Engineering and Innovation Center</a> (KGEO, Thailand), with <a href="https://kirim.kmutt.ac.th/converis/portal/detail/Person/54338034;jsessionid=zvmHwL9_0ucaw9cu72KglOHDF13_5BdtfLqxmzPG.kirim-web?lang=en_GB">Dr. Pariwate Varnakovida</a>. <br>
 <br>
